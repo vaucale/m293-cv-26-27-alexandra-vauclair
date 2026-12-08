@@ -1,5 +1,7 @@
 # Crée ton CV HTML en ligne
 
+Alexandra Vauclair
+
 **C'est ton tour !** Réalise cet exercice étape par étape.
 Une fois terminé, compare ton travail avec la **Check-list** en bas de page.
 
