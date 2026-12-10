@@ -24,7 +24,7 @@ Voici un guide qui regroupe les remarques et astuces données lors des revues de
     └─ index.html
   ```
 
-- Noms de fichiers et de dossiers **en minuscules**, sans espaces, sans accents ni caractères spéciaux (exemple : `css/trop-style.css`). Windows ne fait pas la différence entre `Photo.jpg` et `photo.jpg`, mais un serveur web oui : ça marche chez vous et ça casse en ligne.
+- Noms de fichiers et de dossiers **en minuscules**, sans espaces, sans accents ni caractères spéciaux (exemple : `main.css`). Windows ne fait pas la différence entre `Photo.jpg` et `photo.jpg`, mais un serveur web oui : ça marche chez vous et ça casse en ligne.
 
 - La page d'accueil s'appelle obligatoirement **`index.html`**.
 
@@ -207,7 +207,7 @@ Voici un guide qui regroupe les remarques et astuces données lors des revues de
   background-image: url("../img/fond.jpg");
   ```
 
-  Attention au chemin : il part du fichier CSS, pas de la page HTML. D'où le `../` pour remonter du dossier `css/`.
+  Attention au chemin : il part du fichier CSS, pas de la page HTML. D'où le `../` pour remonter du dossier `main.css`.
 
 ---
 
