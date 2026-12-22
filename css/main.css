@@ -1,27 +1,42 @@
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
+:root {
+    --font-couleur: rgba(255, 238, 250,0.6);
 }
 
 body {
-    font-family: system-ui, sans-serif;
-    font-size: 1.125rem;
+    background-color: var(--font-couleur);
+    font-family: "Playfair Display", serif;
     line-height: 1.5;
-    color: darkslategray;
-    background-color: whitesmoke;
 }
-
-img {
-    display: block;
-    max-width: 100%;
-    height: auto;
+header,footer {
+    background-color: #ffb7c4;
 }
-
-a {
-    color: steelblue;
+footer{
+    text-align: center;
 }
-
-a:hover {
-    color: midnightblue;
+/* playfair-display-regular - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Playfair Display';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/playfair-display-v40-latin-regular.woff2') format('woff2');
+}
+.titre{
+    font-size: 5rem;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+h2{
+    font-size: 2rem;
+    font-style: italic;
+}
+nav a {
+    color:#852c33 ;
+    text-decoration: none;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+.photo {
+    max-width: 200px;
 }
